@@ -3,7 +3,7 @@ repos:
     rev: v0.17.6
     hooks:
       - id: ruff-check
-        args: [--exit-non-zero-on-fix]
+        args: [--exit-non-zero-on-fix, --fix]
 
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v6.0.0

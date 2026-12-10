@@ -3096,7 +3096,6 @@ msgstr ""
 "    (2000, 1500)\n"
 
 #. turtle._Screen.setup
-#, python-format
 msgid ""
 "Set the size and position of the main window.\n"
 "\n"

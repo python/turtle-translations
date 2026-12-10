@@ -1,8 +1,9 @@
+#!/usr/bin/env python3
 """Tooling for maintaining the turtle docstring catalogs."""
 
 import argparse
 import platform
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 from babel.messages.catalog import Catalog
@@ -99,7 +100,7 @@ def cmd_update(args):
         catalog = read_catalog(path)
         catalog.update(template, no_fuzzy_matching=args.no_fuzzy)
         catalog.version = template.version
-        catalog.revision_date = datetime.now(timezone.utc)
+        catalog.revision_date = datetime.now(UTC)
         write_catalog(catalog, path, ignore_obsolete=args.drop_obsolete)
         print(f"Updated: {path.relative_to(ROOT)}")
 
